@@ -7,4 +7,4 @@
 
 
 ***
- **# 终极方法：发送邮箱获取地址 nvyouguan@gmai.com**
+ **# 终极方法：发送邮箱获取地址 nvyouguan@gmail.com**
